@@ -12,7 +12,7 @@ For example, let's say you have array:
 > 4, 1, 5, 2, 3
 
 Cycle sort would start at index 0, which is **4**. Then it would calculate the number of items _before_ **4**, which is **3**. It would calculate the number of items _after_ **4**, which is **1**. It would then realize that **4** needs to be the fourth item in the sorted array. The item that is currently already there is **2**. So it would place the **4** in that spot, then calculate where **2** would go.
-
+            2
 > 4, 1, 5, **4**, 3  -------------> _2_
 
  and place it in that spot (which is the second item). The second item is already occupied by a **1**, so it would calculate its position to be the first item.
