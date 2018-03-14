@@ -20,7 +20,7 @@ Now it compares the **second** and **fifth** elements, which are in order. Notic
 
 The first pass is over, so it _divides the gap_ (which is **3**) _again_. The new gap is 2.3, which rounds down to **2**.
 
-It compares the **first** element with the **third** element. These are correct. Then it compares the **second **and **fourth**, which are also both correct. Finally, it compares the **third** and **fifth** elements, which are out of order, so it swaps them.
+It compares the **first** element with the **third** element. These are correct. Then it compares the **second** and **fourth**, which are also both correct. Finally, it compares the **third** and **fifth** elements, which are out of order, so it swaps them.
 
 > 2, 1, **3**, 4, **5**
 
