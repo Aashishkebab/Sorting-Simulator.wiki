@@ -26,5 +26,9 @@ It compares the **first** element with the **third** element. These are correct.
 
 Now that this pass is complete, it _divides the gap by **1.3** again_. This yields a gap of 1.53, which rounds down to **1**. The sort now effectively performs Bubble Sort, and the algorithm ensures that gap is always minimum 1.
 
-The **first** and **second** elements are out of order, so it swaps them. It then compares the **second** and **third**, **third** and **fourth**, **fourth** and **fifth**. These are all in order.
+The **first** and **second** elements are out of order, so it swaps them.
+
+> **1**, **2**, 3, 4, 5
+
+It then compares the **second** and **third**, **third** and **fourth**, **fourth** and **fifth**. These are all in order.
 Even though it is sorted, it goes through one more iteration. It will then exit because nothing was swapped in that iteration, so it means that the array is sorted.
