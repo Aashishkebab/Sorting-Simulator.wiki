@@ -1,7 +1,7 @@
-Average time complexity - O(n^2)
-Best-Case time complexity - O(n)
-Worst-Case time complexity - O(n^2)
-Worst-case space complexity - O(1)
+### Average time complexity - O(n^2)
+### Best-Case time complexity - O(n)
+### Worst-Case time complexity - O(n^2)
+### Worst-case space complexity - O(1)
 
 **Cocktail Sort**, which is also known as **Cocktail Shaker Sort**, is a variation of **Bubble Sort** that iterates through the array both forward and backward. This improves greatly on one of Bubble Sort's weaknesses, namely an array pre-sorted in reverse order. This is because, in Bubble Sort, an element can only move backward one spot per pass.
 
