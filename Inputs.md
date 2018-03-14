@@ -18,7 +18,9 @@ The text fields for user input. The generator will generate integers between **S
 If a non-random **Input Type** is selected, then the generator will try to create an equal number of each generated integer.
 For example, if the user inputs **Input Size** = 10, **Smallest Number** = -2, and **Largest Number** = 2, **Input Type** = _Already Sorted_ then the generated array will be
 > -2, -2, -1, -1, 0, 0, 1, 1, 2, 2.
-If the user inputs **Input Size** = 6, **Smallest Number** = 0, and **Largest Number** = 12, **Input Type** = _Reverse order_, then the generated array will be > 12, 10, 8, 6, 4, 2.
+
+If the user inputs **Input Size** = 6, **Smallest Number** = 0, and **Largest Number** = 12, **Input Type** = _Reverse order_, then the generated array will be
+> 12, 10, 8, 6, 4, 2.
 
 ### Input Size
 The number of generated items.
