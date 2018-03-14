@@ -4,6 +4,8 @@
 ### Worst-case space complexity - O(1)
 
 **Bubble Sort** is probably the simplest mainstream sorting algorithm. It is sometimes also known as **Sinking Sort**.
+While it has the same time complexity as **Selection Sort**, it is usually slower, because in the worst case it makes n^2 - n swaps between elements, whereas Selection Sort only makes n swaps even in the worst case. They both make the same number of comparisons.
+
 It starts at the first index, compares it with the second index, and then swaps them if they are out of order. It then iterates through the entire array doing this.
 It makes multiple passes and just keeps swapping things until the array is sorted. However, each pass ends one element to the left of the previous. The first pass ends on the last element, the second pass ends on the element before the last, etc. This is because the greatest element inherently moves to the correct index on each pass.
 
