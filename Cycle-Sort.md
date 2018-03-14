@@ -13,18 +13,28 @@ For example, let's say you have array:
 
 Cycle sort would start at index 0, which is **4**. Then it would calculate the number of items _before_ **4**, which is **3**. It would calculate the number of items _after_ **4**, which is **1**. It would then realize that **4** needs to be the fourth item in the sorted array. The item that is currently already there is **2**. So it would place the **4** in that spot, then calculate where **2** would go.
 
-           2
-> 4, 1, 5, **4**, 3
+> 4, 1, 5, **4**, 3  -------------> _2_
 
- and place it in that spot (which is the second item). The second item is already occupied by a **1**, so it would calculate its position to be the first item.
-Since it has now gotten back to the starting point, the first "cycle" is completed.
+It then places the _2_ in its' spot (which is the second item). The second item is already occupied by a **1**, so it would calculate its position.
+
+> 4, **2**, 5, **4**, 3  -------------> _1_
+
+It would then place the _1_ in its position. Since it has now gotten back to the starting point, the first "cycle" is completed.
 The array now looks like this:
 
-> 1, 2, 5, 4, 3
+> **1**, 2, 5, 4, 3
 
-The algorithm now proceeds to start a new cycle at the second item for the second cycle. However, this is already in the correct spot, so then it moves on the the third item, which is a **5**. It places this in the fifth spot, then calculates what was previously there (a **3**), and places that in the third spot. The third cycle is now complete, and the array is completely sorted.
+The algorithm now proceeds to start a new cycle at the second item for the second cycle.
 
-> 1, 2, 3, 4, 5
+> 1, **2**, 5, 4, 3
 
-However, the algorithm will keep iterating through until it finishes every cycle (each of which will not actually modify the array).
+However, this is already in the correct spot, so then it moves on the the third item, which is a **5**. It places this in the fifth spot, then calculates the position of what was previously there (a **3**).
+
+> 1, 2, 5, 4, **5**  -------------> _3_
+
+It then places that in the third spot. The third cycle is now complete, and the array is completely sorted.
+
+> 1, 2, **3**, 4, 5
+
+However, the algorithm will keep iterating through until it finishes every cycle (**4** and **5**) (each of which will not actually modify the array).
 The algorithm only wrote to the array n times.
