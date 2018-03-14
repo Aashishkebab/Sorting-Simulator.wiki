@@ -11,13 +11,13 @@ For example, let's say you have array:
 
 > 4, 1, 5, 2, 3
 
-Cycle sort would start at index 0, which is '4'. Then it would calculate the number of items _before_ 4, which is 3. It would calculate the number of items _after_ 4, which is 1. It would then realize that '4' needs to be the fourth item in the sorted array. The item that is currently already there is '2'. So it would place the 4 in that spot, then calculate where '2' would go, and place it in that spot (which is the second item). The second item is already occupied by a '1', so it would calculate its position to be the first item.
+Cycle sort would start at index 0, which is *4*. Then it would calculate the number of items _before_ *4*, which is *3*. It would calculate the number of items _after_ *4*, which is *1*. It would then realize that *4* needs to be the fourth item in the sorted array. The item that is currently already there is *2*. So it would place the *4* in that spot, then calculate where *2* would go, and place it in that spot (which is the second item). The second item is already occupied by a *1*, so it would calculate its position to be the first item.
 Since it has now gotten back to the starting point, the first **cycle** is completed.
 The array now looks like this:
 
 > 1, 2, 5, 4, 3
 
-The algorithm now proceeds to start a new cycle at the second item for the second cycle. However, this is already in the correct spot, so then it moves on the the third item, which is a '5'. It places this in the fifth spot, then calculates what was previously there (a '3'), and places that in the third spot. The third cycle is now complete, and the array is completely sorted.
+The algorithm now proceeds to start a new cycle at the second item for the second cycle. However, this is already in the correct spot, so then it moves on the the third item, which is a *5*. It places this in the fifth spot, then calculates what was previously there (a *3*), and places that in the third spot. The third cycle is now complete, and the array is completely sorted.
 
 > 1, 2, 3, 4, 5
 
