@@ -11,25 +11,25 @@ For example, let's say we have array:
 
 > 4, 1, 5, 2, 3
 
-Bubble sort compares **4** and **1** (the first and second items). They are out of order, so it swaps them.
+Bubble sort compares **4** and **1** (the **first** and `second` items). They are out of order, so it swaps them.
 
 > **1**, **4**, 5, 2, 3
 
-Now it compares the second and third elements (**4** and **5**). These are correct, so it moves on to the third and fourth (**5** and **2**). These are out of order, so it swaps them.
+Now it compares the **second **and **third **elements (**4** and **5**). These are correct, so it moves on to the **third** and **fourth** (**5** and **2**). These are out of order, so it swaps them.
 
 > 1, 4, **2**, **5**, 3
 
-Now it compares the fourth and fifth (**5** and **3**), and they are out of order, so it swaps them.
+Now it compares the **fourth** and **fifth** (**5** and **3**), and they are out of order, so it swaps them.
 
 > 1, 4, 2, **3**, **5**
 
 The first pass is complete. Now it starts again at the beginning, but it ignores the last element because it knows it's in the correct place.
 
-It compares the first two elements (**1** and **4**). They are correct, so it moves on to the second and third elements (**4** and **2**). These are out of order, so it swaps them.
+It compares the first two elements (**1** and **4**). They are correct, so it moves on to the **second** and **third** elements (**4** and **2**). These are out of order, so it swaps them.
 
 > 1, **2**, **4**, 3, 5
 
-Then it compares the third and fourth elements (**4** and **3**), and they are out of order, so it swaps them.
+Then it compares the **third** and **fourth** elements (**4** and **3**), and they are out of order, so it swaps them.
 
 > 1, 2, **3**, **4**, 5
 
