@@ -6,7 +6,6 @@ The algorithms will never call themselves. Generally speaking, an iterative appr
 ### Average time complexity - O(n^2)
 ### Best-Case time complexity - O(n^2)
 ### Worst-Case time complexity - O(n^2)
-
 ### Worst-case space complexity - O(n)
 
 **Cycle Sort** writes to the array as few times as possible.
