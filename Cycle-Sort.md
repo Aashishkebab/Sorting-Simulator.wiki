@@ -1,4 +1,3 @@
-## Cycle Sort
 ### Average time complexity - O(n^2)
 ### Best-Case time complexity - O(n^2)
 ### Worst-Case time complexity - O(n^2)
