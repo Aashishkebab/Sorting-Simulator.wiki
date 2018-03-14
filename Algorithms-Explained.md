@@ -3,9 +3,9 @@ These algorithms iterate through the array, make comparisons, and perform operat
 The algorithms will never call themselves. Generally speaking, an iterative approach uses less memory but is also slower than a recursive approach.
 
 ## Cycle Sort
-# Average time complexity - O(n^2)
-# Best-Case time complexity - O(n^2)
-# Worst-Case time complexity - O(n^2)
+### Average time complexity - O(n^2)
+### Best-Case time complexity - O(n^2)
+### Worst-Case time complexity - O(n^2)
 
 # Worst-case space complexity - O(n)
 
