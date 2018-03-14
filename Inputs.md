@@ -23,7 +23,9 @@ then the generated array will be
 
 > -2, -2, -1, -1, 0, 0, 1, 1, 2, 2.
 
-> If the user inputs **Input Size** = 6, **Smallest Number** = 0, and **Largest Number** = 12, **Input Type** = _Reverse order_
+If the user inputs
+
+> **Input Size** = 6, **Smallest Number** = 0, and **Largest Number** = 12, **Input Type** = _Reverse order_
 
 then the generated array will be
 
