@@ -7,7 +7,7 @@ The algorithms will never call themselves. Generally speaking, an iterative appr
 ### Best-Case time complexity - O(n^2)
 ### Worst-Case time complexity - O(n^2)
 
-# Worst-case space complexity - O(n)
+### Worst-case space complexity - O(n)
 
 **Cycle Sort** writes to the array as few times as possible.
 It starts on the first element and iterates through the array from left to right. It counts the number of items that are greater and then counts the number of items that are smaller than the item at the current index. Using this information, it is able to calculate the exact position in the array at which the element needs to be placed.
