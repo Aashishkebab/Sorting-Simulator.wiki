@@ -16,26 +16,31 @@ Let's use the following array as an example:
 After the first pass, it places the **1** into the new array because it is the smallest element in the array. It then deletes it from the original.
 
 > Original array: 4, 5, 2, 3
+
 > New Array: **1**, -, -, -, -
 
 As can be seen, the **1** was deleted from the original array. Next is **2**.
 
 > Original array: 4, 5, 3
+
 > New Array: 1, **2**, -, -, -
 
 And then **3**.
 
 > Original array: 4, 5
+
 > New Array: 1, 2, **3**, -, -
 
 And then **4**.
 
 > Original array: 5
+
 > New Array: 1, 2, 3, **4**, -
 
 And then **5**.
 
 > Original array:
+
 > New Array: 1, 2, 3, 4, **5**
 
 The number of array writes is only **n**, so it is efficient in memory writes.
