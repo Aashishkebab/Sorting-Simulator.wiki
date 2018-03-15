@@ -10,7 +10,8 @@ Aashish Sort 5 finds the minimum value in the array, places it into a new array 
 Let's use the following array as an example:
 
 > Original array: 4, 1, 5, 2, 3
-New Array: -, -, -, -, -
+
+> New Array: -, -, -, -, -
 
 After the first pass, it places the **1** into the new array because it is the smallest element in the array. It then deletes it from the original.
 
