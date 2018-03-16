@@ -3,7 +3,7 @@
 ### Worst-Case time complexity - O(n ^ (log2(n))
 ### Worst-case space complexity - Ω(3n)
 
-**Slow Sort** is a garbage joke algorithm.
+**Slow Sort** is a joke algorithm.
 
 Let's say you have the following array:
 
