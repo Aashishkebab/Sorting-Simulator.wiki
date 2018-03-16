@@ -6,7 +6,7 @@
 **Quick Sort** is an intuitive algorithm that works by choosing pivots.
 It chooses a pivot element, then moves every element _smaller_ than the pivot to its _left_, and every element _greater_ to its _right_. It then recursively calls itself on each of those "piles". My implementation uses the **last** element in the array as the pivot point.
 
-Say we have this array (this is different from the arrays in the other pages):
+Say we have this array:
 
 > 5, 1, 4, 2, 3
 
