@@ -1,5 +1,5 @@
-### Average time complexity - O(n^3)
-### Best-Case time complexity - Θ(n^2)
+### Average time complexity - Θ(n^3)
+### Best-Case time complexity - O(n^2)
 ### Worst-Case time complexity - Ω(n^3)
 ### Worst-case space complexity - O(3)
 
