@@ -13,11 +13,11 @@ Take the following array:
 
 Gravity Sort creates a two-dimensional abacus from this:
 
-> 4 4 4 4
-> 1
-> 5 5 5 5 5
-> 2 2
-> 3 3 3
+> * 4 4 4 4
+> * 1
+> * 5 5 5 5 5
+> * 2 2
+> * 3 3 3
 
 It then lets the beads 'fall' into place.
 Let's go through it from bottom to top.
