@@ -23,10 +23,10 @@ It then lets the beads 'fall' into place.
 Let's go through it from bottom to top.
 
 First the two third, fourth, fifth, and sixth **7**s on the third row fall down to the bottom:
-> * 4 4 4 4 _7_ _7_ _7_ _7_
-> * 1       |
-> * 7 7 7   |
-> * 2 2     V
+> * 4 4 4 4
+> * 1
+> * 7 7 7
+> * 2 2
 > * 3 3 3 **7** **7** **7** **7**
 
 Next the third **7** falls down one level to the second row from the bottom.
