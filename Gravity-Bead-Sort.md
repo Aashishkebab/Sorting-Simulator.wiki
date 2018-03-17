@@ -13,9 +13,9 @@ Take the following array:
 
 Gravity Sort creates a two-dimensional abacus from this:
 
-`4   4   4   4`
+`4   4   4   4
 
-`1`
+1`
 
 `5   5   5   5   5`
 
