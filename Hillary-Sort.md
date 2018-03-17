@@ -1,6 +1,6 @@
-### Average time complexity - O(n)
+### Average time complexity - Θ(n)
 ### Best-Case time complexity - Θ(n)
-### Worst-Case time complexity - Ω(n)
+### Worst-Case time complexity - Θ(n)
 ### Worst-case space complexity - O(1)
 
 **Hillary Sort** is a corrupt sorting algorithm that ensures that the population is never informed of what went on behind the scenes!
