@@ -5,7 +5,7 @@
 
 **Bucket Sort** is most likely the fastest sorting algorithm for numbers. It only works on the set of natural numbers, and negative integers would cause it to fail.
 
-It splits elements into "buckets" based on their values.
+It splits elements into "buckets" based on their values. It basically counts how many of each value exist, and place that count in buckets.
 
 Let's say we have the following array:
 
