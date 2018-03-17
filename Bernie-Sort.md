@@ -1,7 +1,7 @@
-### Average time complexity - O(n^3)
-### Best-Case time complexity - Θ(n^2)
-### Worst-Case time complexity - Ω(n^3)
-### Worst-case space complexity - O(3)
+### Average time complexity - O(2n)
+### Best-Case time complexity - Θ(2n)
+### Worst-Case time complexity - Ω(2n)
+### Worst-case space complexity - O(1)
 
 - This is satirical. Nothing more.
 * This is very obviously not the accurate standpoint of the political figure in this algorithm.
