@@ -1,6 +1,6 @@
 ### Average time complexity - Θ(0)
 ### Best-Case time complexity - Θ(0)
-### Worst-Case time complexity - Θ(0)
+### Worst-Case time complexity - Θ(1)
 ### Worst-case space complexity - O(1)
 
 * This is satire. I respect the right for anyone to hold any opinion on any topic.
