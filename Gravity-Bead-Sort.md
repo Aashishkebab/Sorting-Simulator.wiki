@@ -20,6 +20,14 @@ Gravity Sort creates a two-dimensional abacus from this:
 > * 3 3 3
 
 It then lets the beads 'fall' into place.
+Let's go through it from right to left, bottom to top.
+
+First the **5** at the far right on the third row falls down to the bottom:
+> * 4 4 4 4
+> * 1
+> * 5 5 5 5
+> * 2 2
+> * 3 3 3   **5**
 
 > * 4
 > * 1 **4**
