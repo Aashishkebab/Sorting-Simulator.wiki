@@ -1,7 +1,7 @@
 ### Average time complexity - Θ(2n)
 ### Best-Case time complexity - Θ(2n)
 ### Worst-Case time complexity - Θ(2n)
-### Worst-case space complexity - O(1)
+### Worst-case space complexity - Θ(1)
 
 - This is satirical. Nothing more.
 * This is very obviously not the accurate standpoint of the political figure in this algorithm.
