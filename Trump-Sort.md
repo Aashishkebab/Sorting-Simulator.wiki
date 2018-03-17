@@ -14,7 +14,7 @@ This is a slightly modified version of [Gant Laborde's idea[(https://medium.com/
 
 Take the following list of citizens for example:
 
-> 4|, 1, 5, 2, 3
+> 4| 1, 5, 2, 3
 
 Trump Sort first builds a wall at element **4**.
 Trump Sort compares the first two items, **4** and **1**. **1** is smaller, so it adds it to the registry of terrorists.
