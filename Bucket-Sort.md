@@ -47,27 +47,27 @@ Then the next item in the original array is **9**. So it increments index 9 (the
 
 > Bucket Array: 0, 2, 0, 0, 1, 1, 0, 0, 0, **1**
 
-The **bucket array** has been completed. Now it places items back into the original array based on their indices.
-Index **0** has no items. Index **1** (the **second** element) has two items. Since it is index **1**, it places the value **1** into the original array twice, starting at the left.
+The **bucket array** has been completed. Now it places items back into a new array based on their indices.
+Index **0** has no items. Index **1** (the **second** element) has two items. Since it is index **1**, it places the value **1** into the new array twice, starting at the left.
 
-> Original array: **1**, **1**, 5, 1, 9
+> New array: **1**, **1**, -, -, -
 
 > Bucket Array: 0, 2, 0, 0, 1, 1, 0, 0, 0, 1
 
 Next, it keeps going. It finds that at index **4** there is a **1** in the Bucket Array, so it places one **4** in the array at the next index.
 
-> Original array: 1, 1, **4**, 1, 9
+> New array: 1, 1, **4**, -, -
 
 > Bucket Array: 0, 2, 0, 0, 1, 1, 0, 0, 0, 1
 
-Next, it finds a **1** at index **5**, so it places one **5** next in the original array, immediately after the element it just placed.
+Next, it finds a **1** at index **5**, so it places one **5** next in the new array, immediately after the element it just placed.
 
-> Original array: 1, 1, 4, **5**, 9
+> New array: 1, 1, 4, **5**, -
 
 > Bucket Array: 0, 2, 0, 0, 1, 1, 0, 0, 0, 1
 
-Finally, it sees the **1** in the Bucket Array at index **9**. So it places a **9** into the original array.
+Finally, it sees the **1** in the Bucket Array at index **9**. So it places a **9** into the new array.
 
-> Original array: 1, 1, 4, 5, **9**
+> New array: 1, 1, 4, 5, **9**
 
 The array is now sorted.
