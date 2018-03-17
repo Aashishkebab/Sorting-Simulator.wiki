@@ -15,7 +15,7 @@ Gravity Sort creates a two-dimensional abacus from this:
 
 > * 4 4 4 4
 > * 1
-> * 5 5 5 5 5 7 7
+> * 7 7 7 7 7 7 7
 > * 2 2
 > * 3 3 3
 
@@ -39,7 +39,7 @@ Next the third **7** falls down one level to the second row from the bottom.
 Next the fourth **4** falls down to the second from the bottom row.
 > * 4 4 4
 > * 1
-> * 5 5
+> * 7 7
 > * 2 2 7 **4**
 > * 3 3 3 7 7 7 7
 
