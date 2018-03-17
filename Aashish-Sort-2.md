@@ -1,6 +1,6 @@
-### Average time complexity - Θ(n^3)
-### Best-Case time complexity - O(n^2)
-### Worst-Case time complexity - Ω(n^3)
+### Average time complexity - O(2n^3)
+### Best-Case time complexity - Ω(n^2)
+### Worst-Case time complexity - Θ(2n^3)
 ### Worst-case space complexity - O(3)
 
 **Aashish Sort 2** is a piece of crap sorting algorithm created by the one and only idjit **Aashish**.
