@@ -1,4 +1,4 @@
-### Average time complexity - Θ(0)
+### Average time complexity - O(1)
 ### Best-Case time complexity - Θ(0)
 ### Worst-Case time complexity - Θ(1)
 ### Worst-case space complexity - O(1)
