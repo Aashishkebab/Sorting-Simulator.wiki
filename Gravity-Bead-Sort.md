@@ -11,7 +11,7 @@ Take the following array:
 
 > 4, 1, 7, 2, 3
 
-Gravity Sort creates a two-dimensional abacus from this:
+Gravity Sort creates a two-dimensional abacus from this. The number of beads in a row relates to the value of the item in that row.:
 
 > * 4 4 4 4
 > * 1
