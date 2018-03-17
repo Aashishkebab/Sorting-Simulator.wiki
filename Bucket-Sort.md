@@ -1,6 +1,6 @@
-### Average time complexity - Θ(n)
-### Best-Case time complexity - Ω(n)
-### Worst-Case time complexity - O(n^2)
+### Average time complexity - Θ(2n)
+### Best-Case time complexity - Ω(2n)
+### Worst-Case time complexity - O(2n)
 ### Worst-case space complexity - O(Integer.MAX_VALUE)
 
 **Bucket Sort** is most likely the fastest sorting algorithm for numbers. It only works on the set of natural numbers, and negative integers would cause it to fail.
