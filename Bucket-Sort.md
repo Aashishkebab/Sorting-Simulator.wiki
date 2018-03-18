@@ -1,3 +1,5 @@
+Note: largest_value = Value of greatest integer in array.
+
 ### Time complexity - O(n + largest_value)
 ### Space complexity - O(largest_value)
 
