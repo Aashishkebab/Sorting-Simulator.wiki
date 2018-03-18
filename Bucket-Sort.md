@@ -1,12 +1,10 @@
-### Average time complexity - Θ(2n)
-### Best-Case time complexity - Ω(2n)
-### Worst-Case time complexity - O(2n)
-### Worst-case space complexity - O(Integer.MAX_VALUE)
+### Time complexity - O(n + largest_value)
+### Space complexity - O(largest_value)
 
-[This](http://www.javacodex.com/Sorting/Bucket-Sort) version of **Bucket Sort** is most likely the fastest sorting algorithm for numbers. It only works on the set of natural numbers, and negative integers would cause it to fail.
+[This](http://www.javacodex.com/Sorting/Bucket-Sort) version of **Bucket Sort** is most likely the fastest possible sorting algorithm for numbers. It only works on the set of natural numbers, and negative integers would cause it to fail.
 
 This implementation of Bucket Sort is one that completely prioritizes speed over memory usage. Its buckets are based on the individual values, and not the most significant digit or some other identifier like other implementations.
-The number of buckets is equal to the largest integer in the array. Its time complexity is theoretically about 2n, but it gets bogged down with any large number due to memory overhead.
+The number of buckets is equal to the largest integer in the array. Its time complexity varies greatly depending on the value of the greatest element in the array.
 
 It splits elements into "buckets" based on their values. It basically counts how many of each value exists, and place that count in buckets. The index in the array of buckets _is_ the elements **value**.
 
