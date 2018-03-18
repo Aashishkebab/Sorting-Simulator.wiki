@@ -5,9 +5,10 @@
 
 [This](http://www.javacodex.com/Sorting/Bucket-Sort) version of **Bucket Sort** is most likely the fastest sorting algorithm for numbers. It only works on the set of natural numbers, and negative integers would cause it to fail.
 
-This implementation of Bucket Sort is one that completely prioritizes speed over memory usage. Its buckets are based on the individual values, and not the most significant digit or something else like other implementations.
+This implementation of Bucket Sort is one that completely prioritizes speed over memory usage. Its buckets are based on the individual values, and not the most significant digit or some other identifier like other implementations.
+The number of buckets is equal to the largest integer in the array. Its time complexity is theoretically about 2n, but it gets bogged down with any large number due to memory overhead.
 
-It splits elements into "buckets" based on their values. It basically counts how many of each value exist, and place that count in buckets.
+It splits elements into "buckets" based on their values. It basically counts how many of each value exists, and place that count in buckets.
 
 Let's say we have the following array:
 
