@@ -6,6 +6,8 @@
 This implementation of Bucket Sort is one that completely prioritizes speed over memory usage. Its buckets are based on the individual values, and not the most significant digit or some other identifier like other implementations.
 The number of buckets is equal to the largest integer in the array. Its time complexity varies greatly depending on the value of the greatest element in the array.
 
+The largest_value could be 10. Or it could be Integer.MAX_VALUE. We don't know up front.
+
 It splits elements into "buckets" based on their values. It basically counts how many of each value exists, and place that count in buckets. The index in the array of buckets _is_ the elements **value**.
 
 Let's say we have the following array:
