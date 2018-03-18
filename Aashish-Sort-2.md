@@ -1,7 +1,7 @@
 ### Average time complexity - O(2n^3)
 ### Best-Case time complexity - Ω(n^2)
 ### Worst-Case time complexity - Θ(2n^3)
-### Worst-case space complexity - O(3)
+### Worst-case space complexity - O(2n + 1)
 
 **Aashish Sort 2** is a piece of crap sorting algorithm created by the one and only idjit **Aashish**.
 It copies the _index of_ the lowest value in the array into the first index of a new array. This array is also treated as an "exceptions" array, to know which elements to ignore. The exceptions/indices array is pre-filled with -1, which is an index that will never exist. It can be any negative value technically.
