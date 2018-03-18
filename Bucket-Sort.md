@@ -1,9 +1,11 @@
+Note: This is not the standard implementation of Bucket Sort. It is [this](http://www.javacodex.com/Sorting/Bucket-Sort) implementation.
+
 ### Average time complexity - Θ(2n)
 ### Best-Case time complexity - Ω(2n)
 ### Worst-Case time complexity - O(2n)
 ### Worst-case space complexity - O(Integer.MAX_VALUE)
 
-**Bucket Sort** is most likely the fastest sorting algorithm for numbers. It only works on the set of natural numbers, and negative integers would cause it to fail.
+This version of **Bucket Sort** is most likely the fastest sorting algorithm for numbers. It only works on the set of natural numbers, and negative integers would cause it to fail.
 
 It splits elements into "buckets" based on their values. It basically counts how many of each value exist, and place that count in buckets.
 
