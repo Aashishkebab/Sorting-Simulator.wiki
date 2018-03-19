@@ -1,4 +1,4 @@
-Hi.
+Here is how to use the program, in depth.
 
 # Inputs
 ## Input Type
