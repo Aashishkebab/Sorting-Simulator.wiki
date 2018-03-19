@@ -54,6 +54,8 @@ Then the next item in the original array is **9**. So it increments index 9 (the
 The **counts array** has been completed. Now it places items back into a new array based on their indices.
 Index **0** has no items. Index **1** (the **second** element) has two items. Since it is index **1**, it places the value **1** into the new array twice, starting at the left.
 
+_Note: In the actual implementation the original array is directly overwritten, but I used a new blank array in this to visualize changes to it easier._
+
 > New array: **1**, **1**, -, -, -
 
 > Counts Array: 0, 2, 0, 0, 1, 1, 0, 0, 0, 1
