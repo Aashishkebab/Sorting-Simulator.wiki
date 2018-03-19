@@ -1,4 +1,5 @@
 Here is how to use the program, in depth.
+To learn more about how each algorithm works, see pages on the right.
 
 # Inputs
 ## Input Type
