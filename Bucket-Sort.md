@@ -3,7 +3,7 @@ Note: largest_value = Value of greatest integer in array.
 ### Time complexity - O(2n + largest_value)
 ### Space complexity - O(largest_value + 1)
 
-[This](http://www.javacodex.com/Sorting/Bucket-Sort) version of **Bucket Sort** is most likely the fastest possible sorting algorithm for numbers. It only works on the set of natural numbers, and negative integers would cause it to fail.
+This version of **Bucket Sort** (which I got from [here](http://www.javacodex.com/Sorting/Bucket-Sort)) is most likely the fastest possible sorting algorithm for numbers. It only works on the set of natural numbers, and negative integers would cause it to fail.
 
 This implementation of Bucket Sort is one that completely prioritizes speed over memory usage. Its buckets are based on the individual values, and not the most significant digit or some other identifier like other implementations.
 The number of buckets is equal to the largest integer in the array. Its time complexity varies greatly depending on the value of the greatest element in the array.
