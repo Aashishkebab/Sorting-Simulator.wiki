@@ -3,7 +3,8 @@ range_of_elements is the difference between the values of the largest and smalle
 ### Time complexity - (3n + range_of_elements)
 ### Space complexity - (n + range_of_elements)
 
-**Pigeonhole Sort** is a sorting algorithm based on the Pigeonhole principle. It is marginally slower than [**Counting Sort**](https://github.com/Aashishkebab/Sorting-Simulator/wiki/Counting-Sort), but it also works with negatives, while Counting Sort doesn't. This is probably the best sorting algorithm for integers.
+**Pigeonhole Sort** is a sorting algorithm based on the Pigeonhole principle. It is marginally slower than [**Counting Sort**](https://github.com/Aashishkebab/Sorting-Simulator/wiki/Counting-Sort), but it also works with negatives, while Counting Sort doesn't.
+It is probably the best sorting algorithm for integers.
 It has to do an extra passthrough at the beginning to find the range, something that Counting Sort does not have to do. However, it uses slightly less memory if the smallest element's value is greater than zero.
 
 It works by finding the largest and smallest values in the array and storing that as the **range**.
