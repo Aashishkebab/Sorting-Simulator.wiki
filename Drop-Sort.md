@@ -1,6 +1,6 @@
-### Average time complexity - O(n ^ 3)
+### Average time complexity - O(n^2)
 ### Best-Case time complexity - Θ(n)
-### Worst-Case time complexity - Ω(n^2 - 2n)
+### Worst-Case time complexity - Ω(4n^2 + 2n)
 ### Worst-case space complexity - O(2)
 
 **Drop Sort** is a lossy sorting algorithm that removes elements lower than the previous from the array. Every time it encounters a smaller element, it deletes it and shifts the entire array to the left.
