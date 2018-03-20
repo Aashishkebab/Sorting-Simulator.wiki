@@ -9,8 +9,8 @@
 
 **Trump Sort** is going to make sorting great again! It will build a _wall_ and keep all the _illegals_ out!.
 
-This is very similar to [drop sort](https://github.com/Aashishkebab/Sorting-Simulator/wiki/Drop-Sort), except much faster, because it rounds up all of the **immigrants** and puts them in a **registry of terrorists**. This is very smart. Trump Sort was invented by a *stable genius* after all!
-This is a slightly modified version of [Gant Laborde's idea[(https://medium.com/@gantlaborde/trump-sort-a-new-sorting-algorithm-b37b1133356a).
+This is very similar to [drop sort](https://github.com/Aashishkebab/Sorting-Simulator/wiki/Drop-Sort), except much faster, because it rounds up all of the **immigrants** and puts them in a **registry**. This is very smart. Trump Sort was invented by a *stable genius* after all!
+This is a slightly modified version of [Gant Laborde's idea](https://medium.com/@gantlaborde/trump-sort-a-new-sorting-algorithm-b37b1133356a).
 
 Take the following list of citizens for example:
 
