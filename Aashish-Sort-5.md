@@ -43,4 +43,4 @@ And then **5**.
 
 > New Array: 1, 2, 3, 4, **5**
 
-The number of array writes is only **n**, so it is efficient in memory writes.
+Considering that it needs to shift the entire array down every time that it "deletes" an item from the original, it is not at all efficient in number of writes.
