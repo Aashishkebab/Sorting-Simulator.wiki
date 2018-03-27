@@ -1,6 +1,6 @@
-### Average time complexity - Θ(n^2)
+### Average time complexity - Θ(2n^2)
 ### Best-Case time complexity - Θ(n^2)
-### Worst-Case time complexity - Θ(n^2)
+### Worst-Case time complexity - Θ(4n^2)
 ### Worst-case space complexity - Θ(n + 1)
 
 **Aashish Sort 5** is a placeholder name for a sorting algorithm I made as an improvement upon **Aashish Sort 2**. Neither are good algorithms.
