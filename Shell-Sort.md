@@ -1,5 +1,5 @@
-### Average time complexity - O(n^2)
-### Best-Case time complexity - O(n^2)
+### Average time complexity - O(n log n)
+### Best-Case time complexity - O(n log n)
 ### Worst-Case time complexity - O(n * (log(n))^2)
 ### Worst-case space complexity - O(1)
 
