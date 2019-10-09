@@ -27,4 +27,4 @@ Then it calls [Insertion Sort](https://github.com/Aashishkebab/Sorting-Simulator
 
 > 1, 2, **3**, **4**, 5
 
-I don't really know how this works. Apparently [this guy](http://www.neubert.net/FSOIntro.html) does. And so does [this guy](http://www.drdobbs.com/database/the-flashsort1-algorithm/184410496).
+I don't really know how this works. Apparently [this homo sapien](http://www.neubert.net/FSOIntro.html) does. And so does [this human](http://www.drdobbs.com/database/the-flashsort1-algorithm/184410496).
