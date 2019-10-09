@@ -10,7 +10,7 @@ The program then iterates through the array again and finds the next lowest item
 
 Here's a basic rundown.
 
-It sets each element of a new "indices" array to the "got excluded minimum _index_" of the original array. The "not excluded minimum index" is a function that that checks each value of the original array, and if it is less than the previous value, it is the new minimum. However, it also checks if the current index is _not_ in the indices array already, and it does so by iterating through the exclusions array to see if index is in there.
+It sets each element of a new "indices" array to the "not excluded minimum _index_" of the original array. The "not excluded minimum index" is a function that that checks each value of the original array, and if it is less than the previous value, it is the new minimum. However, it also checks if the current index is _not_ in the indices array already, and it does so by iterating through the exclusions array to see if index is in there.
 
 At the end, it has an array of all the indexes to the elements in the original array in sorted order. It now has to figure out what is at those indices, kind of like dereferencing the array, if you want to think of it that way.
 
