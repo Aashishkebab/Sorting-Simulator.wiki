@@ -1,6 +1,8 @@
 Here is how to use the program, in depth.
 To learn more about how each algorithm works, see pages on the right.
 
+Note: Big O notation generally simplifies (ie **O(2n + 3)** becomes **O(n)**, as all constants are removed), however I didn't do so in the descriptions of the algorithms here to give a better picture of their exact time complexities.
+
 # Inputs
 ## Input Type
 How items in the array are generated.
