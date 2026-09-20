@@ -54,7 +54,7 @@ It calls itself on _Bucket 40_, ignoring the _ten's_ place and moving on to the 
 
 > Buckets 04**8** and 04**9** are empty.
 
-Not it is done with Bucket 0**4**x, so it returns:
+Now it is done with Bucket 0**4**x, so it returns:
 
 >Original Bucket **0**xx: 58, 47, 1, 43, 47
 
